@@ -14,17 +14,18 @@ Fix **multiplayer disconnect fix pc games** on Windows 10/11. Built for PC gamer
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://xkoezcdxslx.korvanta.xyz/)** |
+| **Direct link** | **[Install](https://undetlghmyb.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://xkoezcdxslx.korvanta.xyz/)** in your browser
+1. Open **[Download](https://undetlghmyb.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
